@@ -46,7 +46,7 @@ Software Engineer with nearly 4 years of experience, mostly on the backend with 
 
 ## 🌱 Currently Learning
 
-- **Advanced Frameworks**: Spring Security, Hibernate  
-- **Cloud & Deployment**: CI/CD Pipelines, Docker, Kubernetes  
-- **Architecture**: Software Application Architecture  
+- Microservices architecture
+- Kubernetes
+- Advanced React
 
