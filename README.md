@@ -26,6 +26,17 @@ Software Engineer with nearly 4 years of experience, mostly on the backend with 
 
 ---
 
+## 💻 Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **Supermarket Management System**<br>[Backend](https://github.com/mohamed-142/supermarket_backend) · [Frontend](https://github.com/mohamed-142/supermarket_frontend) | A system for running a supermarket: cashier screen, stock, suppliers, deliveries, customers, and reports, in Arabic and English. In development. | Java, Spring Boot, PostgreSQL, React, TypeScript |
+| **[GUC Staff and HR Portal](https://github.com/mohamed-142/GUC-PORTAL)** | A university team project: attendance, leave requests, salaries, and teaching schedules for university staff. | MongoDB, Express.js, React, Node.js |
+| **[Database Engine](https://github.com/mohamed-142/Database-engine)** | A small database engine written from scratch, with B+ tree indexes. | Java |
+| **[Media Web Application](https://github.com/mohamed-142/Media-web-application)** | A movie website with accounts, search, trailers, and a watchlist. | Node.js, Express.js, EJS |
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Core Skills
