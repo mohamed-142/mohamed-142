@@ -29,10 +29,10 @@ Software Engineer with nearly 4 years of experience, mostly on the backend with 
 ## 🛠️ Tech Stack
 
 ### Core Skills
-- **Languages**: Java, Python, JavaScript, Node.js
-- **Frameworks**: Spring Boot, Hibernate, Express.js
-- **Databases**: MongoDB, MySQL, Oracle DB, IBM Db2
-- **Tools**: Git, Jenkins, Docker
+- **Languages**: Java, JavaScript, TypeScript, PHP, Python, SQL
+- **Frameworks**: Spring Boot, Hibernate/JPA, Laravel, Express.js, React
+- **Databases**: Oracle Database, IBM DB2, PostgreSQL, MySQL, MongoDB
+- **Tools**: Keycloak, Docker, GCP, GitHub Actions, Maven, Git
 - **Web Services**: REST, SOAP
 
 ## 📊 GitHub Stats
