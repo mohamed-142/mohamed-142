@@ -22,9 +22,7 @@
 
 ## 🚀 About Me
 
-🎯 **Experienced Software Engineer** with over **2+ years** of professional expertise in designing and developing scalable backend systems for fintech and enterprise applications.  
-📈 Passionate about building **robust architectures**, **secure APIs**, and middleware solutions that process **1M+ transactions daily**.  
-🌍 Currently working at **Al-Rajhi Bank**, creating backend systems that serve over **10M customers**.
+Software Engineer with nearly 4 years of experience, mostly on the backend with Java, Spring Boot, and PHP/Laravel. Currently at WalaPlus. Before that, I worked on Al Rajhi Bank's mobile app and corporate portal, including 9 months onsite in Saudi Arabia.
 
 ---
 
